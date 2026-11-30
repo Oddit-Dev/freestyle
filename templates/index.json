@@ -15,9 +15,9 @@
       "settings": {
         "image": "shopify://shop_images/Frame_26696.jpg",
         "mobile_image": "shopify://shop_images/FREESTYLE_Bundle_Header_720x755_V5.jpg",
-        "heading": "<p>Skin Protection Duo</p>",
-        "text": "Save on our new diapers + wipes bundle",
-        "button_text": "Shop Now",
+        "heading": "<p>Your whole routine,&nbsp;</p><p>one box</p>",
+        "text": "Hyper absorbent diapers + 99% water wipes, delivered together every month.",
+        "button_text": "Shop the Duo",
         "button_link": "shopify://products/skinprotectionduo",
         "text_alignment": "align-left"
       }
