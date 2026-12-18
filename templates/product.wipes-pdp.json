@@ -38,7 +38,10 @@
           "settings": {
             "title": "Select size:",
             "sizes_accent_colors": "1 - F3B232 | FBECA6\n2 - F9E07D | FBECA6\n3 - CBDB2A| E2E66A\n4 - 8BB6E1 | C3D6EE\n5 - AC95C7 | C4B3D7\n6 - F04C5E | F6A1B2",
-            "show_weight": false
+            "show_weight": false,
+            "hidden_sizes": "",
+            "enable_bundle_mode": false,
+            "bundle_label": "select two sizes"
           }
         },
         "separator_WX87Ph": {
@@ -182,6 +185,7 @@
       ],
       "settings": {
         "sizes_accent_colors": "1 - F3B232 | FBECA6\n2 - F3B232 | FBECA6\n3 - CBDB2A| E2E66A\n4 - 8BB6E1 | C3D6EE\n5 - AC95C7 | C4B3D7\n6 - F04C5E | F6A1B2",
+        "pill_companion": "",
         "review_numbers": "<p>4.8 based on <a href=\"#pdp-reviews\" title=\"#pdp-reviews\">1000+ Reviews</a></p>",
         "extra_product_for_bambootek": "",
         "extra_product_quantity": 0,
@@ -368,6 +372,7 @@
         },
         "icon_cPwWet": {
           "type": "icon",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Works_Overnight.png",
             "heading": "Total Chlorine Free",
@@ -397,6 +402,7 @@
         "icon_JCck3C",
         "icon_wr7y76"
       ],
+      "disabled": true,
       "name": "Icon With Text",
       "settings": {
         "background_image": "shopify://shop_images/HEADER_F1F2F5.jpg",
