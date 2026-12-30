@@ -202,7 +202,7 @@
           "type": "content_block",
           "settings": {
             "block_title": "Verified lab + dermatologist testing",
-            "richtext_1": "<p>Independently tested by third-party labs SGS and Vartest with published results, supported by dermatologist testing and clinician + pediatrician review</p>",
+            "richtext_1": "<p>Independently tested by third-party labs SGS and Vartest with published results, supported by dermatologist, pediatrician, and clinician review</p>",
             "richtext_2": ""
           }
         },
